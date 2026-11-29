@@ -62,6 +62,7 @@ class EndometriosisRepository extends HttpProvider {
                       hint: 'Height(feet)',
                       hintBn: 'উচ্চতা (ফুট)',
                       type: ContentEnum.BMI,
+                      required: true,
                       initialValue: isDetailsView? inputs?.firstWhereOrNull((item)=>item?.questionCode == 'BMI')?.answerText![0]: heightInFeet?.toString(),
                       validators: [
                         FormBuilderValidators.min(0, errorText: 'Min 0'.tr),
