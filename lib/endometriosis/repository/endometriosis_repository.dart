@@ -73,7 +73,7 @@ class EndometriosisRepository extends HttpProvider {
                       key: 'BMI_hi_child',
                       hint: 'Height(inch)',
                       hintBn: 'উচ্চতা (ইঞ্চি)',
-                      required: false,
+                      required: true,
                       initialValue: isDetailsView? inputs?.firstWhereOrNull((item)=>item?.questionCode == 'BMI')?.answerText![1]: heightInInchi?.toString(),
                       validators: [
                         FormBuilderValidators.transform(<String>(value)=> value == null || value.toString().isEmpty ? "0" : value, FormBuilderValidators.min(0, errorText: 'Min 0'.tr)),
