@@ -9,6 +9,10 @@ class Utils {
   static bool isLocaleEn() {
     return Get.locale.toString() == 'en_US';
   }
+
+  static bool isLocaleBn() {
+    return Get.locale.toString() == 'bn_BD';
+  }
   static String? getDigitBanglaFromEnglish(String? number) {
     var englishToBanglaDigitsMap = HashMap<String, String>();
     englishToBanglaDigitsMap["0"] = "০";

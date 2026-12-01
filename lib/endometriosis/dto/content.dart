@@ -1,4 +1,5 @@
 import 'package:flutter_form_builder/flutter_form_builder.dart';
+import 'package:flutter_rapid/flutter_rapid.dart';
 import 'package:form_builder_validators/form_builder_validators.dart';
 
 import '../../common/method/utils.dart';
@@ -63,26 +64,26 @@ class Content {
   }
 
   getLabel() {
-    if(Utils.isLocaleEn()) {
-      return label??'';
+    if(Utils.isLocaleBn()) {
+      return labelBn??label?.tr??'';
     } else {
-      return labelBn??'';
+      return label?.tr??'';
     }
   }
 
   getHint() {
-    if(Utils.isLocaleEn()) {
-      return hint;
-    } else {
+    if(Utils.isLocaleBn()) {
       return hintBn;
+    } else {
+      return hint.tr;
     }
   }
 
   getDescription() {
-    if(Utils.isLocaleEn()) {
-      return description??'';
+    if(Utils.isLocaleBn()) {
+      return descriptionBn??description?.tr??'';
     } else {
-      return descriptionBn??'';
+      return description?.tr??'';
     }
   }
 }
