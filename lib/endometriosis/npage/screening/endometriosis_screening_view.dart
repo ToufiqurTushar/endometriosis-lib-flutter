@@ -1,3 +1,4 @@
+import 'package:endometriosis_lib_flutter/common/method/utils.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_form_builder/flutter_form_builder.dart';
 import 'package:flutter_rapid/flutter_rapid.dart';
@@ -25,7 +26,7 @@ class EndometriosisScreeningView extends RapidView<EndometriosisScreeningLogic> 
       child: Scaffold(
         appBar: AppBar(
           leading: IconButton(icon: const Icon(Icons.arrow_back), onPressed: ()=>controller.pressBackWarning(),),
-          title: Text("${'title_screening_page'.tr} ${kDebugMode?controller.currentPage.page:""}"),
+          title: Text("${'title_screening_page'.tr} ${kDebugMode?controller.currentPage.page?.trDigits:""}"),
           backgroundColor: Colors.white,
           foregroundColor: ColorConfig.textFieldIconColor,
           titleTextStyle: const TextStyle(fontSize: 18, color: ColorConfig.textFieldIconColor, fontWeight: FontWeight.bold),
