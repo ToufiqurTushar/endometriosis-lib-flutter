@@ -42,10 +42,10 @@ class EndometriosisHomeLogic extends RapidStartLogic {
     });
   }
   toggleLanguage() {
-    if(Utils.isLocaleEn()){
-      globalState.changeLocale("bn_BD");
-    } else {
+    if(Utils.isLocaleBn()){
       globalState.changeLocale("en_US");
+    } else {
+      globalState.changeLocale("bn_BD");
     }
   }
 }
