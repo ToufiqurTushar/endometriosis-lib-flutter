@@ -1,7 +1,5 @@
 import 'package:flutter_rapid/flutter_rapid.dart';
 
-import '../../common/method/utils.dart';
-
 class Data  {
   int? intValue;
   double? doubleValue;
@@ -38,12 +36,8 @@ class Data  {
 
   static fromJsonList(list) => List<Data>.from(list.map((x) => Data.fromJson(x)));
 
-  getLabel() {
-    if(Utils.isLocaleEn()) {
-      return labelEn??'';
-    } else {
-      return labelBn??'';
-    }
-  }
+  // labelEn is used as the translation key (`.tr`). labelBn is intentionally not read here;
+  // Bangla (and other languages) live in EndometriosisHomeI18N.
+  getLabel() => (labelEn ?? '').tr;
 
 }

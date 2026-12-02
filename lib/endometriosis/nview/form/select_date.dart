@@ -1,4 +1,5 @@
 import 'package:endometriosis_lib_flutter/endometriosis/nview/form/read_only_text.dart';
+import 'package:endometriosis_lib_flutter/common/extension/string_extension.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_cupertino_date_picker_fork/flutter_cupertino_date_picker_fork.dart';
 import 'package:flutter_form_builder/flutter_form_builder.dart';
@@ -52,7 +53,7 @@ Widget SelectDate(Content content, context, GlobalKey form, {double elevation = 
                             child: Row(
                               mainAxisAlignment: MainAxisAlignment.spaceBetween,
                               children: [
-                                Text(field.value != null ?  DateFormat("dd MMMM yyyy").format(field.value) : content.hint, style: TextStyle(color: field.value == null? ColorConfig.textFieldHintColor: null),),
+                                Text(field.value != null ?  DateFormat("dd MMMM yyyy").format(field.value).trDate() : content.getHint(), style: TextStyle(color: field.value == null? ColorConfig.textFieldHintColor: null),),
                                 const Icon(Icons.calendar_today, color: ColorConfig.textFieldIconColor,)
                               ],
                             ),
@@ -80,7 +81,7 @@ Widget SelectDate(Content content, context, GlobalKey form, {double elevation = 
                 ),
               if(content.description != null) Padding(
                 padding: const EdgeInsets.only(top: 8.0, bottom: 4),
-                child: Text(content.description!),
+                child: Text(content.getDescription()),
               ),
             ]
         ),

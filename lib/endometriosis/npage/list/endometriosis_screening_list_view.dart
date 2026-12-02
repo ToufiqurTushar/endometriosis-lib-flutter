@@ -49,8 +49,8 @@ class EndometriosisScreeningListView extends RapidView<EndometriosisScreeningLis
               itemBuilder: (context, index) {
                 var result = controller.resultList[index];
                 var title = result.getRiskScale()!;
-                var subtitle = DateFormat('hh:mm a').format(DateTime.fromMillisecondsSinceEpoch(result.createdAt??DateTime.now().millisecondsSinceEpoch)).trDigit();
-                var date = DateFormat('dd MMM yyyy').format(DateTime.fromMillisecondsSinceEpoch((result.createdAt??DateTime.now().millisecondsSinceEpoch))).trDigit();
+                var subtitle = DateFormat('hh:mm a').format(DateTime.fromMillisecondsSinceEpoch(result.createdAt??DateTime.now().millisecondsSinceEpoch)).trDate();
+                var date = DateFormat('dd MMM yyyy').format(DateTime.fromMillisecondsSinceEpoch((result.createdAt??DateTime.now().millisecondsSinceEpoch))).trDate();
                 return ScreeningListItem(context: context, title: title, subtitle: subtitle, color: result.colorCode!.toColor(), date: date , onTap:(){
                   Get.toNamed(EndometriosisResultView.routeName, arguments: EndometriosisResultArgument(result: result));
                 });

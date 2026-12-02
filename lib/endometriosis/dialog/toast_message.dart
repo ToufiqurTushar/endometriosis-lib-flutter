@@ -76,7 +76,7 @@ class ShowToast{
       child: ListTile(
         minLeadingWidth: 0,
         leading: Transform.scale(scale: 0.5, child: const CircularProgressIndicator(color: Colors.white)),
-        title: Text(message??"Loading...", style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.bold),),
+        title: Text(message??"Loading...".tr, style: const TextStyle(color: Colors.white, fontSize: 14, fontWeight: FontWeight.bold),),
       ),
     );
 

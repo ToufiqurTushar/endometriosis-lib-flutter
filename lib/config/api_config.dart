@@ -213,7 +213,7 @@ String handleDioError(dio.DioException error) {
     case dio.DioExceptionType.connectionTimeout:
     case dio.DioExceptionType.sendTimeout:
     case dio.DioExceptionType.receiveTimeout:
-      return "Timeout occurred!";
+      return "Timeout occurred!".tr;
     case dio.DioExceptionType.badResponse:
       final statusCode = error.response?.statusCode;
       if (statusCode != null) {
@@ -225,13 +225,13 @@ String handleDioError(dio.DioException error) {
     case dio.DioExceptionType.cancel:
       break;
     case dio.DioExceptionType.unknown:
-      return "No Internet Connection";
+      return "No Internet Connection".tr;
     case dio.DioExceptionType.badCertificate:
-      return "Internal Server Error";
+      return "Internal Server Error".tr;
     case dio.DioExceptionType.connectionError:
       return "message_no_internet".tr;
     default:
-      return "Unknown Error";
+      return "Unknown Error".tr;
   }
-  return "Unknown Error";
+  return "Unknown Error".tr;
 }

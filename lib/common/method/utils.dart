@@ -52,6 +52,6 @@ class Utils {
     return List.generate(max - min + 1, (index) => min + index);
   }
   static List<Data> getAgeDataList(int min, int max) {
-    return getIntList(min:min, max:max).map((i) => Data(labelEn: "${i} years",labelBn: "${(i).toString().trDigit()} বছর", value: i)).toList();
+    return getIntList(min:min, max:max).map((i) => Data(labelEn: "${i.toString().trDigit()} ${'years'.tr}", value: i)).toList();
   }
 }

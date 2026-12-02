@@ -22,7 +22,6 @@ class ItemFeelingDepressedAnxious extends StatefulWidget {
 
 class _ItemFeelingDepressedAnxiousState extends State<ItemFeelingDepressedAnxious> {
   var label = "";
-  var labelBn = "";
   var customContent = Content();
   @override
   void initState() {
@@ -30,16 +29,12 @@ class _ItemFeelingDepressedAnxiousState extends State<ItemFeelingDepressedAnxiou
     var selectedValueForMarried = widget.form.currentState!.getRawValue("pmi1");
     if(selectedValueForMarried == YesNoEnum.YES.value) {
       label = "Do you feel depressed or anxious due to any of the following: infertility, pain during intercourse, lower abdominal pain during or outside of menstruation, pain during menstruation while defecating, or pain while urinating?";
-      labelBn = "আপনি কি নিম্নলিখিত যে কোনও এক বা একাধিক কারণে হতাশাগ্রস্ত বা উদ্বিগ্নতা অনুভব করেন: গর্ভধারণে অক্ষমতা, সহবাসের সময় ব্যথা, মাসিকের সময়ে বা মাসিকের সময় বাদ দিয়ে তলপেটে ব্যথা, মাসিক চলাকালীন সময়ে মলত্যাগ বা প্রস্রাব করার সময় ব্যথা?";
       customContent = widget.content;
       customContent.label = label;
-      customContent.labelBn = labelBn;
     } else {
       label = "Do you feel depressed or anxious due to any of the following: lower abdominal pain during or outside of menstruation, pain during menstruation while defecating, or pain while urinating?";
-      labelBn = "আপনি কি নিম্নলিখিত যে কোনও এক বা একাধিক কারণে হতাশাগ্রস্ত বা উদ্বিগ্নতা অনুভব করেন: মাসিকের সময়ে বা মাসিকের সময় বাদ দিয়ে তলপেটে ব্যথা, মাসিক চলাকালীন সময়ে মলত্যাগ বা প্রস্রাব করার সময় ব্যথা?";
       customContent = widget.content;
       customContent.label = label;
-      customContent.labelBn = labelBn;
     }
   }
   @override

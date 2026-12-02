@@ -59,6 +59,248 @@ class EndometriosisHomeI18N {
         'label_personal_history_based_question': 'ব্যক্তিগত ইতিহাস প্রশ্ন',
         'label_risk_factor_based_question': 'ঝুঁকির কারণ প্রশ্ন',
         'label_symptom_based_question': 'উপসর্গ ভিত্তিক প্রশ্ন',
+
+        // ===================== Questionnaire (from message.txt) =====================
+        // Common / Validation
+        'Age': 'বয়স',
+        'Min 0': 'সর্বনিম্ন ০',
+        'Max 7': 'সর্বোচ্চ ৭',
+        'Max 11.99': 'সর্বোচ্চ ১১.৯৯',
+        'Max 160': 'সর্বোচ্চ ১৬০',
+        'Max 11': 'সর্বোচ্চ ১১',
+        'Max 30': 'সর্বোচ্চ ৩০',
+        // ================= PAGE 1 =================
+        'What is your date of birth?': 'আপনার জন্ম তারিখ কবে?',
+        'Write down your Height & Weight': 'আপনার উচ্চতা এবং ওজন লিখুন',
+        'Height(feet)': 'উচ্চতা (ফুট)',
+        'Height(inch)': 'উচ্চতা (ইঞ্চি)',
+        'Weight(kg)': 'ওজন(কেজি)',
+        'At what age did you have your first period?':
+            'কত বছর বয়সে আপনার প্রথম মাসিক শুরু হয়েছিলো?',
+        'Are you married?': 'আপনি কি বিবাহিত ?',
+        'At what age did you get married?': 'কত বছর বয়সে আপনার বিয়ে হয়েছিল?',
+        'Do you have any children?': 'আপনার সন্তান হয়েছে?',
+        'How many children have you had so far?':
+            'এই পর্যন্ত আপনার কয়টি সন্তান হয়েছে?',
+        'Child': 'টি সন্তান',
+        '3 or More than 3 Children': '৩ টি বা ৩ টির অধিক সন্তান',
+        // ================= PAGE 2 =================
+        'Do you have a history of early pregnancy loss (Miscarriage, Ectopic pregnancy, Termination of pregnancy)':
+            'কোনো কারণে কখনো কি অকালে আপনার গর্ভের বাচ্চা নষ্ট  হয়েছিলো? (গর্ভপাত / একটোপিক প্রেগন্যান্সি  / টারমিনেশন অব প্রেগন্যান্সি)',
+        'Do you have a history of early pregnancy loss due to any of the following causes?':
+            'নিম্নলিখিত কোনো কারণে কখনো কি অকালে আপনার গর্ভের বাচ্চা নষ্ট  হয়েছিলো? (গর্ভপাত / একটোপিক প্রেগন্যান্সি  / টারমিনেশন অব প্রেগন্যান্সি)',
+        'Miscarriage: Spontaneous pregnancy loss occurring before 24 weeks of gestation.\n\nEctopic pregnancy: A pregnancy that occurs outside the uterine cavity.\n\nTermination of pregnancy:  Occurs before 24 weeks, either medically or surgically.':
+            'গর্ভপাত: প্রাকৃতিকভাবে বা স্বতঃস্ফূর্তভাবে ২৪ সপ্তাহের আগে গর্ভের বাচ্চা নষ্ট হওয়া।\n\nএকটোপিক প্রেগন্যান্সি: ভ্রূণ জরায়ুর বাহিরে থাকলে যেমন ডিম্বনালী।\n\nটারমিনেশন অব প্রেগন্যান্সি: ঔষধ বা অপারেশনের মাধ্যমে ২৪ সপ্তাহের আগে গর্ভের বাচ্চা নষ্ট করা।',
+        'Miscarriage': 'গর্ভপাত',
+        'Ectopic pregnancy': 'একটোপিক প্রেগন্যান্সি',
+        'Termination of pregnancy': 'টার্মিনেশন অব প্রেগন্যান্সি',
+        'At what age did you first conceive?':
+            'কত বছর বয়সে আপনি প্রথম গর্ভধারণ করেছিলেন?',
+        // ================= PAGE 3 =================
+        'Do you have / had a history of infertility or difficulties in conceiving?':
+            'আপনার কি বন্ধ্যাত্ব বা সন্তান ধারণে (গর্ভধারণে) অক্ষমতা আছে বা কখনো ছিলো?',
+        // ================= PAGE 4 =================
+        'Have you ever sought treatment for infertility or difficulties in conceiving?':
+            'আপনি কি কখনো বন্ধ্যাত্ব বা সন্তান ধারণে (গর্ভধারণ) অক্ষমতার জন্য চিকিৎসা নিয়েছেন?',
+        'How long have you sought treatment for infertility or difficulties in conceiving?':
+            'বন্ধ্যাত্ব বা সন্তান ধারণে (গর্ভধারণ) অক্ষমতার জন্য আপনি কতদিন চিকিৎসা নিয়েছেন?',
+        'Year': 'বছর',
+        'Month': 'মাস',
+        'Day': 'দিন',
+        // ================= PAGE 5 =================
+        'Have you been using any of the following contraceptive method?':
+            'আপনি কি কখনো নিম্নলিখিত কোন জন্মনিয়ন্ত্রণ পদ্ধতি ব্যবহার করেছেন?',
+        'Condom': 'কনডম',
+        'Oral Contraceptives': 'জন্মনিয়ন্ত্রণ বড়ি',
+        'Intra Uterine Contraceptive device':
+            'জরায়ুর ভেতরে জন্মনিয়ন্ত্রণ ডিভাইস',
+        'Calendar Rhythm method': 'ক্যালেন্ডার রিদম পদ্ধতি',
+        'Contraceptive Implant': 'জন্মনিয়ন্ত্রণ ইমপ্ল্যান্ট',
+        'Tubectomy or tubal ligation': 'টিউবেকটমি বা টিউবাল লাইগেশন',
+        'Injectable Contraceptives': 'জন্মনিয়ন্ত্রণ ইনজেকশন',
+        // ================= PAGE 6 =================
+        'Has anyone in your family (blood related relatives) suffered from endometriosis? (severe lower abdominal pain during menstruation)':
+            'আপনার পরিবারের কেউ (রক্ত সম্পর্কীয় আত্মীয়) কি এন্ডোমেট্রিওসিস (মাসিকের সময় তলপেটে তীব্র ব্যথা) রোগে ভুগছেন বা ভুগেছেন?',
+        // ================= PAGE 7 =================
+        'What is the usual interval between your menstrual cycles?':
+            'আপনার মাসিক  সাধারণত কতদিন পরপর হয়?',
+        'How many days does your period usually last?':
+            'আপনার মাসিক সাধারণত কতদিন থাকে?',
+        // ================= PAGE 8 =================
+        'Which type of bleeding do you usually experience during your menstruation?':
+            'মাসিকের সময় সাধারণত আপনার নিম্নলিখিত কোন ধরণের রক্তপাত হয় বলে আপনি  মনে  করেন?',
+        'Excessive or heavy bleeding refers to the need to change a fully soaked pad 8 to 10 times or more within 24 hours or a single day during menstruation.':
+            'অতিরিক্ত বা অনেক বেশি রক্তপাত বলতে বোঝায়, মাসিক চলাকালীন ২৪ ঘণ্টা বা ১ দিনের মাঝে যদি চুপচুপে ভেজা প্যাড  ৮ থেকে ১০ বার বা তার বেশি বার বদলানোর প্রয়োজন হয়।',
+        'Do you usually pass clotted blood during menstruation?':
+            'মাসিকের সময় কি সাধারণত আপনার চাকা চাকা জমাট বাঁধা রক্ত যায়?',
+        // ================= PAGE 9 =================
+        "Did you experience a small amount of vaginal bleeding (just a few drops of blood) during the first ten days after birth? (If you don't know, you can ask your mother)":
+            'আপনার জন্মের প্রথম দশ দিনের মধ্যে আপনার মাসিকের রাস্তা (যোনিপথ) দিয়ে সামান্য পরিমাণে রক্তপাত (মাত্র কয়েক ফোঁটা রক্ত) হয়েছিল কিনা? (না জানা থাকলে মায়ের কাছ থেকে জেনে নিতে পারেন)',
+        "A newborn female infant may experience slight vaginal bleeding any time between the first 2 to 10 days after birth. This is a natural phenomenon known as false menstruation.' It occurs when the mother's estrogen hormone levels suddenly drop after birth. The pink or blood-colored discharge should not remain more than 3 to 4 days.":
+            'জন্মের প্রথম ২-১০ দিনের মধ্যে যে কোনও সময়ে নবজাতক কন্যা শিশুদের যোনিপথ দিয়ে সামান্য রক্তপাত হতে পারে। এটি একটি প্রাকৃতিক ঘটনা যা নকল ঋতুস্রাব নামে পরিচিত। জন্মের পরে মায়ের ইস্ট্রোজেন হরমোন হঠাৎ হ্রাস পেলে এটি হয়ে থাকে। গোলাপী বা রক্ত রঙযুক্ত স্রাব ৩-৪ দিনের বেশি যায় না।',
+        // ================= PAGE 10 =================
+        'Do you know if you have ovarian cyst?':
+            'আপনার ডিম্বাশয়ে বা ওভারিতে কি সিস্ট আছে ?',
+        'An ovarian cyst is a type of sac that usually filled with fluid. These cysts may develop within or on the surface of the ovary. Women have one ovary on each side of the uterus. Many people mistakenly think that ovarian cysts are ovarian tumors.':
+            'ডিম্বাশয়ের সিস্ট হল এক ধরণের থলি, সাধারণত তরল দিয়ে ভরা থাকে। এই সিস্টগুলো ডিম্বাশয়ের ভিতরে বা উপরিভাগে হয়ে থাকে। মহিলাদের জরায়ুর দুপাশে একটি করে ডিম্বাশয় থাকে। অনেকেই এটিকে ডিম্বাশয়ের টিউমার মনে করে থাকেন।',
+        // ================= PAGE 11 =================
+        'Do you have a history of  surgery  in the Uterus / Ovary / Vagina due to following causes? (Tumor related, Menstrual irregularity related, Birth defect related)':
+            'আপনার কি কখনো জরায়ু বা ডিম্বাশয় বা যোনিপথে উল্লিখিত কারণে কোন অপারেশন  হয়েছে? (টিউমার জনিত/ মাসিক বন্ধ জনিত/ জন্ম ত্রুটি জনিত)',
+        // ================= PAGE 12 =================
+        'Do you usually experience lower abdominal pain during menstruation?':
+            'আপনি কি সাধারণত মাসিকের সময় তলপেটে ব্যথা অনুভব করেন?',
+        'How severe is the pain you usually experience?':
+            'আপনি যে ব্যথা অনুভব করেন, সাধারণত তার তীব্রতা কত?',
+        'Which pattern of pain do you usually experience during your menstruation from the following options? (You may select the option that most closely matches your usual pattern of pain)':
+            'মাসিকের সময় নিচের কোন ধরনের ব্যথা সাধারণত আপনি অনুভব করেন? (সাধারণত যে ধরনের ব্যথা অনুভব করেন, তার সাথে সবচেয়ে বেশি মিলে যায় এমন অপশন নির্বাচন করতে পারবেন)',
+        'Does the pain gradually increase during each menstrual cycle compared to previous?':
+            'প্রতি মাসে মাসিকের সময় ব্যথা কি আগের চেয়ে ধীরে ধীরে বেড়ে যায় বা বৃদ্ধি পায়?',
+        // ================= PAGE 13 =================
+        'Do you usually take any painkillers for pain during menstruation?':
+            'আপনি কি সাধারণত মাসিকের সময় ব্যথার জন্য কোন ব্যাথানাশক ঔষধ খান?',
+        'Does the menstrual pain usually subside with medication?':
+            'মাসিকের ব্যথা কি সাধারণত ঔষধ দিয়ে কমে যায় ?',
+        // ================= PAGE 14 =================
+        'For the last 6 months or more, have you experience lower abdominal pain aside from your menstrual period, and/or does this pain sometimes persist throughout the month?':
+            'গত ৬ মাস বা তার বেশি সময় ধরে, আপনি কি মাসিকের সময় বাদ দিয়ে তলপেটে ব্যথা অনুভব করেছেন, এবং/অথবা এই ব্যথা কি মাঝে মাঝে পুরো মাস জুড়ে থেকে যায়?',
+        // ================= PAGE 15 =================
+        'Do you experience pain during intercourse?':
+            'আপনি কি সহবাসের সময় ব্যথা অনুভব করেন?',
+        'Pain that occurs during sexual intercourse and is felt in the deeper parts of the vagina or lower abdomen. The pain begins after some time of pain-free sexual activity.':
+            'যৌন মিলনের সময় যে ব্যথা হয়, তা যোনিপথের গভীর অংশে বা তলপেটে অনুভূত হয়। যৌন মিলন শুরু করার কিছু সময় পর এই ব্যাথা শুরু হয়।',
+        // ================= PAGE 16 =================
+        'Constipation': 'কোষ্ঠকাঠিন্য',
+        'Diarrhoea': 'ডায়রিয়া',
+        'Have blood in stools': 'মলত্যাগ করলে মলের সাথে রক্ত আসা',
+        'Feeling of abdominal fullness': 'পেট ভরে গেছে এমন অনুভূতি',
+        'Nausea': 'বমি বমি ভাব',
+        'Flatulence': 'পেট ফাঁপা',
+        'Abdominal discomfort during menstruation': 'পেটে অস্বস্তি',
+        'Do you experience any one or more of the following during menstruation: constipation, diarrhea, have blood in stool, feeling of abdominal fullness, nausea, flatulence, or abdominal discomfort?':
+            'মাসিক চলাকালীন সময়ে আপনি কি নিম্নলিখিত এক বা একাধিক সমস্যা অনুভব করেন: কোষ্ঠকাঠিন্য, ডায়রিয়া, মলত্যাগ করলে মলের সাথে রক্ত আসা, পেট ভরে গেছে এমন অনুভূতি, বমি বমি ভাব, পেট ফাঁপা অথবা পেটে অস্বস্তি?',
+        // ================= PAGE 17 =================
+        'Do you have pain during defecation in your anus while you have your period?':
+            'মাসিকের সময় যখন মলত্যাগ করেন, তখন কি আপনি পায়খানার রাস্তায় বা পায়ুপথে কোন ব্যথা অনুভব করেন?',
+        // ================= PAGE 18 =================
+        'Do you feel pain when you urinate during menstruation?':
+            'মাসিকের সময় যখন মূত্রত্যাগ বা প্রস্রাব করেন, তখন কি আপনি প্রস্রাবের রাস্তায় কোন ব্যথা অনুভব করেন?',
+        // ================= PAGE 19 =================
+        'Are you absent from class/work more often during your periods because of pain?':
+            'আপনি কি ব্যথার কারণে মাসিকের সময় ক্লাসে /কাজে প্রায়ই অনুপস্থিত থাকেন?',
+
+        // ===================== Enum options (key = enum labelEn) =====================
+        // bleedding_enum.dart
+        'Scanty bleeding': 'অল্প বা সামান্য রক্তপাত',
+        'Normal bleeding': 'স্বাভাবিক রক্তপাত',
+        'Heavy bleeding': 'অতিরিক্ত বা অনেক বেশি রক্তপাত',
+        // menstrual_cycle_enum.dart
+        '<21 Days': '২১ দিনের আগে',
+        '21-35 Days': '২১ থেকে ৩৫ দিনের মাঝে',
+        '>35 Days': '৩৫ দিনের পরে',
+        // pain_rating_enum.dart
+        'No pain (0)': 'কোন ব্যথা নেই (০)',
+        'Mild pain (1-3)': 'হালকা ব্যথা (১-৩)',
+        'Moderate pain (4-6)': 'মাঝারি ব্যথা (৪-৬)',
+        'Severe pain (7-10)': 'তীব্র ব্যথা (৭-১০)',
+        // pattern of pain_enum.dart
+        'Pain starts before the menstrual cycle, increases in the middle,intensifies at the end, and often persists even after menstruation ends':
+            'মাসিক শুরু হওয়ার আগে ব্যথা শুরু হয়, মাসিকের মাঝামাঝি পর্যায়ে ব্যথা বেড়ে যায় এবং মাসিকের শেষের দিকে ব্যথা তীব্রতর হয়। অনেক সময় ব্যথা মাসিক শেষ হওয়ার পরেও থেকে যায়।',
+        'Pain starts at the onset of menstruation, intensifies in the middle, and continues until the end':
+            'মাসিক শুরু হওয়ার সাথে সাথে ব্যথা শুরু হয়, মাসিকের মাঝামাঝি পর্যায়ে ব্যথা বেড়ে যায় এবং এই ব্যথা মাসিকের শেষ পর্যন্ত তীব্র অবস্থায় থেকে যায়।',
+        'Pain starts before the start of menstruation and subsides within 2-3 days':
+            'মাসিক শুরু হওয়ার আগে ব্যথা শুরু হয় এবং দুই থেকে তিন দিনের মধ্যে ব্যথা কমে যায়।',
+        'Pain starts at the onset of menstruation and subsides within 2-3 days':
+            'মাসিক শুরু হওয়ার সাথে সাথেই ব্যথা শুরু হয় এবং দুই থেকে তিন দিনের মধ্যে ব্যথা কমে যায়।',
+        // period_last_days_enum.dart
+        '1-7 Days': '১ থেকে ৭ দিন',
+        '>7 Days': '৭ দিনের বেশি',
+        // relationship_enum.dart
+        'Mother': 'মা',
+        'Sister': 'বোন',
+        'Twin sister': 'যমজ বোন',
+        'Maternal aunt': 'খালা',
+        'Paternal aunt': 'ফুপু',
+        // yes_no_divorced_enum.dart
+        'Yes': 'হ্যাঁ',
+        'No': 'না',
+        'Divorced': 'তালাকপ্রাপ্ত/ডিভোর্সড',
+        // yes_no_dontknow_enum.dart
+        'Don’t know': 'জানা নেই',
+        // yes_no_enum.dart
+        // yes_no_often_enum.dart
+        'Often': 'প্রায়ই',
+
+        // ===================== Moved from widgets =====================
+        'Do you feel depressed or anxious due to any of the following: infertility, pain during intercourse, lower abdominal pain during or outside of menstruation, pain during menstruation while defecating, or pain while urinating?':
+            'আপনি কি নিম্নলিখিত যে কোনও এক বা একাধিক কারণে হতাশাগ্রস্ত বা উদ্বিগ্নতা অনুভব করেন: গর্ভধারণে অক্ষমতা, সহবাসের সময় ব্যথা, মাসিকের সময়ে বা মাসিকের সময় বাদ দিয়ে তলপেটে ব্যথা, মাসিক চলাকালীন সময়ে মলত্যাগ বা প্রস্রাব করার সময় ব্যথা?',
+        'Do you feel depressed or anxious due to any of the following: lower abdominal pain during or outside of menstruation, pain during menstruation while defecating, or pain while urinating?':
+            'আপনি কি নিম্নলিখিত যে কোনও এক বা একাধিক কারণে হতাশাগ্রস্ত বা উদ্বিগ্নতা অনুভব করেন: মাসিকের সময়ে বা মাসিকের সময় বাদ দিয়ে তলপেটে ব্যথা, মাসিক চলাকালীন সময়ে মলত্যাগ বা প্রস্রাব করার সময় ব্যথা?',
+        'Infertility is defined as not being able to achieve pregnancy after 6 months of having regular, unprotected intercourse.':
+            'বন্ধ্যাত্ব হলো ৬ মাস ধরে কোন ধরনের জন্ম নিয়ন্ত্রণ পদ্ধতি ব্যবহার না করে নিয়মিত স্বামী সহবাস করার পরেও গর্ভধারণ (সন্তান ধারণ) করতে না পারা।',
+        'Infertility is defined as not being able to achieve pregnancy after 1 year of having regular, unprotected intercourse.':
+            'বন্ধ্যাত্ব হলো ১২ মাস বা ১ বছর ধরে কোন ধরনের জন্ম নিয়ন্ত্রণ পদ্ধতি ব্যবহার না করে নিয়মিত স্বামী সহবাস করার পরেও গর্ভধারণ (সন্তান ধারণ) করতে না পারা।',
+
+        // ===================== Other UI text (new Bangla - please review) =====================
+        'Select': 'সিলেক্ট করুন',
+        'years': 'বছর',
+        'See References and Citations': 'তথ্যসূত্র ও উদ্ধৃতি দেখুন',
+        'References & Citations': 'তথ্যসূত্র ও উদ্ধৃতি',
+        'Scientific References': 'বৈজ্ঞানিক তথ্যসূত্র',
+        'All self-assessment screening questions and methodologies are validated based on established medical publications and certifications.':
+            'সকল স্ব-মূল্যায়ন স্ক্রীনিং প্রশ্ন ও পদ্ধতি প্রতিষ্ঠিত চিকিৎসা প্রকাশনা ও সনদের ভিত্তিতে যাচাইকৃত।',
+        'Official Certificates': 'অফিসিয়াল সনদপত্র',
+        'BMRC Certificate': 'বিএমআরসি সনদ',
+        'Bangladesh Medical Research Council':
+            'বাংলাদেশ মেডিকেল রিসার্চ কাউন্সিল',
+        'BBS Certificate': 'বিবিএস সনদ',
+        'Bangladesh Bureau of Statistics': 'বাংলাদেশ পরিসংখ্যান ব্যুরো',
+        '5 References of Endometriosis': 'এন্ডোমেট্রিওসিসের ৫টি তথ্যসূত্র',
+        'Ref': 'তথ্যসূত্র',
+        'Copied to Clipboard': 'ক্লিপবোর্ডে কপি করা হয়েছে',
+        'Reference text copied successfully.':
+            'তথ্যসূত্রের লেখা সফলভাবে কপি হয়েছে।',
+        'Copy Reference': 'তথ্যসূত্র কপি করুন',
+        'Failed to load PDF': 'পিডিএফ লোড করা যায়নি',
+        'Refer Successful!': 'রেফার সফল হয়েছে!',
+        'Dhaka Medical College (DMC)': 'ঢাকা মেডিকেল কলেজ (ডিএমসি)',
+        'Sir Salimullah Medical College (SSMC)':
+            'স্যার সলিমুল্লাহ মেডিকেল কলেজ (এসএসএমসি)',
+        'Combined Military Hospital (Dhaka)- (CMH)':
+            'কম্বাইন্ড মিলিটারি হাসপাতাল (ঢাকা)- (সিএমএইচ)',
+        'Bangladesh Medical University (BMU)':
+            'বাংলাদেশ মেডিকেল বিশ্ববিদ্যালয় (বিএমইউ)',
+        'OGSB Hospital and IRCH': 'ওজিএসবি হাসপাতাল ও আইআরসিএইচ',
+        'Loading...': 'লোড হচ্ছে...',
+        'Timeout occurred!': 'সময়সীমা শেষ হয়েছে!',
+        'No Internet Connection': 'ইন্টারনেট সংযোগ নেই',
+        'Internal Server Error': 'অভ্যন্তরীণ সার্ভার ত্রুটি',
+        'Unknown Error': 'অজানা ত্রুটি',
+        // Date / time (used by String.trDate())
+        'January': 'জানুয়ারি',
+        'February': 'ফেব্রুয়ারি',
+        'March': 'মার্চ',
+        'April': 'এপ্রিল',
+        'May': 'মে',
+        'June': 'জুন',
+        'July': 'জুলাই',
+        'August': 'আগস্ট',
+        'September': 'সেপ্টেম্বর',
+        'October': 'অক্টোবর',
+        'November': 'নভেম্বর',
+        'December': 'ডিসেম্বর',
+        'Jan': 'জানুয়ারি',
+        'Feb': 'ফেব্রুয়ারি',
+        'Mar': 'মার্চ',
+        'Apr': 'এপ্রিল',
+        'Jun': 'জুন',
+        'Jul': 'জুলাই',
+        'Aug': 'আগস্ট',
+        'Sep': 'সেপ্টেম্বর',
+        'Oct': 'অক্টোবর',
+        'Nov': 'নভেম্বর',
+        'Dec': 'ডিসেম্বর',
+        'AM': 'এএম',
+        'PM': 'পিএম',
       },
       "kn_IN": {
         'title_endometriosis': 'ಎಂಡೋಮೆಟ್ರಿಯೋಸಿಸ್',
