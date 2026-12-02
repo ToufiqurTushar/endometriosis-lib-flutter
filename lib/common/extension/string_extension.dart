@@ -14,7 +14,7 @@ extension StringExtension on String {
       return Color(int.parse("0x$hexColor"));
     }
   }
-  String trDigit() => Utils.isLocaleEn()?this: Utils.getDigitBanglaFromEnglish(this)??"";
+  String trDigit() => Utils.isLocaleBn()?Utils.getDigitBanglaFromEnglish(this)??"":trDigits;
 
   /// Translates the month names / AM-PM markers of a string formatted by [DateFormat]
   /// (e.g. "02 Dec 2026", "10:30 AM") and converts its digits for the active locale.
@@ -26,3 +26,5 @@ extension StringExtension on String {
     return translated.trDigit();
   }
 }
+
+

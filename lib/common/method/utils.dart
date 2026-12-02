@@ -55,3 +55,29 @@ class Utils {
     return getIntList(min:min, max:max).map((i) => Data(labelEn: "${i.toString().trDigit()} ${'years'.tr}", value: i)).toList();
   }
 }
+
+
+extension LocalizedNumber on Object {
+  String get trDigits {
+    final langCode = Get.locale?.languageCode ?? 'en';
+    String input = toString();
+
+    const Map<String, List<String>> digitMaps = {
+      'en': ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9'], // English
+      'te': ['౦', '౧', '౨', '౩', '౪', '౫', '౬', '౭', '౮', '౯'], // Telugu (te_IN)
+      'or': ['୦', '୧', '୨', '୩', '୪', '୫', '୬', '୭', '୮', '୯'], // Odia (or_IN)
+      'hi': ['०', '१', '२', '३', '४', '५', '६', '७', '८', '९'], // Hindi (hi_IN)
+      'ta': ['௦', '௧', '௨', '௩', '௪', '௫', '௬', '௭', '௮', '௯'], // Tamil (ta_IN)
+      'bn': ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'], // Bengali (bn_BD)
+    };
+
+    final targetDigits = digitMaps[langCode];
+    if (targetDigits == null || langCode == 'en') return input;
+
+    const englishDigits = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9'];
+    for (int i = 0; i < 10; i++) {
+      input = input.replaceAll(englishDigits[i], targetDigits[i]);
+    }
+    return input;
+  }
+}

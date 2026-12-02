@@ -25,7 +25,7 @@ Widget DropDown(Content content, context, GlobalKey form, {double elevation = 0,
               //enabled: parentCondition,
               initialValue: content.initialValue??'null',
               name: content.key!,
-              items: [Data(value: 'null', labelEn: 'Select'), ...content.options!].map((Data data) => DropdownMenuItem<String>(
+              items: [Data(value: 'null', labelEn: 'Select'.tr), ...content.options!].map((Data data) => DropdownMenuItem<String>(
                 alignment: AlignmentDirectional.centerStart,
                 value: data.value.toString(),
                 child: Text(data.getLabel()??content.getHint(), style: TextStyle(color: data.value == 'null'? ColorConfig.textFieldHintColor: null),),
