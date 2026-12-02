@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_rapid/flutter_rapid.dart';
 
+import '../../common/extension/string_extension.dart';
 import '../../config/color_config.dart';
 import '../pdf_viewer/pdf_viewer_page.dart';
 
@@ -23,9 +24,9 @@ class ReferencesCitationsView extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.grey.shade50,
       appBar: AppBar(
-        title: const Text(
-          'References & Citations',
-          style: TextStyle(fontWeight: FontWeight.w600),
+        title: Text(
+          'References & Citations'.tr,
+          style: const TextStyle(fontWeight: FontWeight.w600),
         ),
         elevation: 0,
         leading: IconButton(
@@ -43,12 +44,12 @@ class ReferencesCitationsView extends StatelessWidget {
               children: [
                 _buildHeaderSection(),
                 const SizedBox(height: 24),
-                _buildSectionTitle('Official Certificates'),
+                _buildSectionTitle('Official Certificates'.tr),
                 const SizedBox(height: 12),
                 _buildCertificateCard(
                   context: context,
-                  title: 'BMRC Certificate',
-                  subtitle: 'Bangladesh Medical Research Council',
+                  title: 'BMRC Certificate'.tr,
+                  subtitle: 'Bangladesh Medical Research Council'.tr,
                   pdfPath: 'assets/pdf/BMRC.pdf',
                   icon: Icons.verified_user_rounded,
                   color: Colors.teal,
@@ -56,14 +57,14 @@ class ReferencesCitationsView extends StatelessWidget {
                 const SizedBox(height: 12),
                 _buildCertificateCard(
                   context: context,
-                  title: 'BBS Certificate',
-                  subtitle: 'Bangladesh Bureau of Statistics',
+                  title: 'BBS Certificate'.tr,
+                  subtitle: 'Bangladesh Bureau of Statistics'.tr,
                   pdfPath: 'assets/pdf/BBS.pdf',
                   icon: Icons.analytics_rounded,
                   color: Colors.indigo,
                 ),
                 const SizedBox(height: 28),
-                _buildSectionTitle('5 References of Endometriosis'),
+                _buildSectionTitle('5 References of Endometriosis'.tr),
                 const SizedBox(height: 12),
                 ListView.separated(
                   shrinkWrap: true,
@@ -95,30 +96,30 @@ class ReferencesCitationsView extends StatelessWidget {
           width: 1,
         ),
       ),
-      child: const Row(
+      child: Row(
         children: [
-          Icon(
+          const Icon(
             Icons.menu_book_rounded,
             color: ColorConfig.textFieldIconColor,
             size: 36,
           ),
-          SizedBox(width: 16),
+          const SizedBox(width: 16),
           Expanded(
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Scientific References',
-                  style: TextStyle(
+                  'Scientific References'.tr,
+                  style: const TextStyle(
                     fontSize: 18,
                     fontWeight: FontWeight.bold,
                     color: Colors.black87,
                   ),
                 ),
-                SizedBox(height: 4),
+                const SizedBox(height: 4),
                 Text(
-                  'All self-assessment screening questions and methodologies are validated based on established medical publications and certifications.',
-                  style: TextStyle(
+                  'All self-assessment screening questions and methodologies are validated based on established medical publications and certifications.'.tr,
+                  style: const TextStyle(
                     fontSize: 13,
                     color: Colors.black54,
                     height: 1.4,
@@ -223,9 +224,9 @@ class ReferencesCitationsView extends StatelessWidget {
                     children: [
                       Icon(Icons.picture_as_pdf_rounded, size: 16, color: color),
                       const SizedBox(width: 4),
-                      const Text(
-                        'View',
-                        style: TextStyle(
+                      Text(
+                        'label_view'.tr,
+                        style: const TextStyle(
                           fontSize: 12,
                           fontWeight: FontWeight.bold,
                           color: Colors.black87,
@@ -269,7 +270,7 @@ class ReferencesCitationsView extends StatelessWidget {
                   borderRadius: BorderRadius.circular(8),
                 ),
                 child: Text(
-                  'Ref #$index',
+                  '${'Ref'.tr} #${index.toString().trDigit()}',
                   style: const TextStyle(
                     fontSize: 12,
                     fontWeight: FontWeight.bold,
@@ -282,15 +283,15 @@ class ReferencesCitationsView extends StatelessWidget {
                 onPressed: () {
                   Clipboard.setData(ClipboardData(text: referenceText));
                   Get.snackbar(
-                    'Copied to Clipboard',
-                    'Reference text copied successfully.',
+                    'Copied to Clipboard'.tr,
+                    'Reference text copied successfully.'.tr,
                     snackPosition: SnackPosition.BOTTOM,
                     backgroundColor: Colors.black87,
                     colorText: Colors.white,
                     duration: const Duration(seconds: 2),
                   );
                 },
-                tooltip: 'Copy Reference',
+                tooltip: 'Copy Reference'.tr,
                 padding: EdgeInsets.zero,
                 constraints: const BoxConstraints(),
               ),

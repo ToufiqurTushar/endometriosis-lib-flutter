@@ -22,7 +22,6 @@ class ItemHistoryOfInfertility extends StatefulWidget {
 
 class _ItemHistoryOfInfertilityState extends State<ItemHistoryOfInfertility> {
   var description = "";
-  var descriptionBn = "";
   var customContent = Content();
   @override
   void initState() {
@@ -32,16 +31,12 @@ class _ItemHistoryOfInfertilityState extends State<ItemHistoryOfInfertility> {
       int age = DateTime.now().year - (selectedValueForAge as DateTime).year;
       if(age > 35) {
         description = "Infertility is defined as not being able to achieve pregnancy after 6 months of having regular, unprotected intercourse.";
-        descriptionBn = "বন্ধ্যাত্ব হলো ৬ মাস ধরে কোন ধরনের জন্ম নিয়ন্ত্রণ পদ্ধতি ব্যবহার না করে নিয়মিত স্বামী সহবাস করার পরেও গর্ভধারণ (সন্তান ধারণ) করতে না পারা।";
         customContent = widget.content;
         customContent.description = description;
-        customContent.descriptionBn = descriptionBn;
       } else {
         description = "Infertility is defined as not being able to achieve pregnancy after 1 year of having regular, unprotected intercourse.";
-        descriptionBn = "বন্ধ্যাত্ব হলো ১২ মাস বা ১ বছর ধরে কোন ধরনের জন্ম নিয়ন্ত্রণ পদ্ধতি ব্যবহার না করে নিয়মিত স্বামী সহবাস করার পরেও গর্ভধারণ (সন্তান ধারণ) করতে না পারা।";
         customContent = widget.content;
         customContent.description = description;
-        customContent.descriptionBn = descriptionBn;
       }
     } else {
       customContent = widget.content;

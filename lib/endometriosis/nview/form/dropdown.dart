@@ -25,13 +25,13 @@ Widget DropDown(Content content, context, GlobalKey form, {double elevation = 0,
               //enabled: parentCondition,
               initialValue: content.initialValue??'null',
               name: content.key!,
-              items: [Data(value: 'null', labelEn: 'Select', labelBn: 'সিলেক্ট করুন'), ...content.options!].map((Data data) => DropdownMenuItem<String>(
+              items: [Data(value: 'null', labelEn: 'Select'), ...content.options!].map((Data data) => DropdownMenuItem<String>(
                 alignment: AlignmentDirectional.centerStart,
                 value: data.value.toString(),
                 child: Text(data.getLabel()??content.getHint(), style: TextStyle(color: data.value == 'null'? ColorConfig.textFieldHintColor: null),),
               )).toList(growable: false),
               decoration: InputDecoration(
-                hintText: content.hint,
+                hintText: content.getHint(),
                 hintStyle: TextStyle(color: ColorConfig.textFieldHintColor, fontSize: 14),
                 border: InputBorder.none,
                 contentPadding: EdgeInsets.symmetric(vertical: 12),
@@ -64,7 +64,7 @@ Widget DropDown(Content content, context, GlobalKey form, {double elevation = 0,
             ),
             if(content.description != null) Padding(
               padding: const EdgeInsets.only(top: 8.0, bottom: 4),
-              child: Text(content.description!),
+              child: Text(content.getDescription()),
             ),
           ]
       ),

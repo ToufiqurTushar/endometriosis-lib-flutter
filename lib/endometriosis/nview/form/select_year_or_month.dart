@@ -30,7 +30,7 @@ Widget SelectYearOrMonth(List<Content> contents, context, GlobalKey form, {doubl
                           name: contents.first.key!,
                           initialValue: contents.first.initialValue,
                           decoration: InputDecoration(
-                            hintText: contents.first.hint,
+                            hintText: contents.first.getHint(),
                             hintStyle: const TextStyle(color: ColorConfig.textFieldHintColor, fontSize: 14),
                             border: InputBorder.none,
                             contentPadding: EdgeInsets.symmetric(vertical: 12),
@@ -62,7 +62,7 @@ Widget SelectYearOrMonth(List<Content> contents, context, GlobalKey form, {doubl
                                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 12),
                                 color: field.value == null || field.value.toString().contains('year')? ColorConfig.textFieldIconColor: ColorConfig.textFieldColor,
                                 width: 70,
-                                child: Text('Year', textAlign: TextAlign.center, style: TextStyle(color: field.value.toString().contains('year')? Colors.white: null),),
+                                child: Text('Year'.tr, textAlign: TextAlign.center, style: TextStyle(color: field.value.toString().contains('year')? Colors.white: null),),
                               ),
                             ),
                             InkWell(
@@ -73,7 +73,7 @@ Widget SelectYearOrMonth(List<Content> contents, context, GlobalKey form, {doubl
                                 padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 12),
                                 color: field.value.toString().contains('month')? ColorConfig.textFieldIconColor: ColorConfig.textFieldColor,
                                 width: 70,
-                                child: Text('Month', textAlign: TextAlign.center, style: TextStyle(color: field.value.toString().contains('month')? Colors.white: null),),
+                                child: Text('Month'.tr, textAlign: TextAlign.center, style: TextStyle(color: field.value.toString().contains('month')? Colors.white: null),),
                               ),
                             )
                           ],);
@@ -85,7 +85,7 @@ Widget SelectYearOrMonth(List<Content> contents, context, GlobalKey form, {doubl
             ),
             if(contents.first.description != null) Padding(
               padding: const EdgeInsets.only(top: 8.0, bottom: 4),
-              child: Text(contents.first.description!),
+              child: Text(contents.first.getDescription()),
             ),
           ]
       ),

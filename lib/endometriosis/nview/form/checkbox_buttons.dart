@@ -66,7 +66,7 @@ Widget CheckboxButtons(Content content, context, GlobalKey form, {double elevati
             ),
             if(content.description != null) Padding(
               padding: const EdgeInsets.only(top: 8.0, bottom: 4),
-              child: Text(content.description!),
+              child: Text(content.getDescription()),
             ),
           ]
       ),

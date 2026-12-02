@@ -12,8 +12,8 @@ class ReferDoctocListDialog extends GetView<EndometriosisResultLogic> {
       child: Container(
         color: ColorConfig.backgroundColor,
         child: Column(children: controller.referDoctorList.map<Widget>((String value){
-          return Card(elevation: 1, child: ListTile(title:Text(value), onTap: (){
-            ShowToast.success('Refer Successful!');
+          return Card(elevation: 1, child: ListTile(title:Text(value.tr), onTap: (){
+            ShowToast.success('Refer Successful!'.tr);
             Get.close(2);
           },));
         }).toList()),

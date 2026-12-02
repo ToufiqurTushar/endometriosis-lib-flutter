@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_rapid/flutter_rapid.dart';
 import 'package:syncfusion_flutter_pdfviewer/pdfviewer.dart';
 
 import '../../config/color_config.dart';
@@ -59,7 +60,7 @@ class _PdfViewerPageState extends State<PdfViewerPage> {
               });
               ScaffoldMessenger.of(context).showSnackBar(
                 SnackBar(
-                  content: Text('Failed to load PDF: ${details.description}'),
+                  content: Text('${'Failed to load PDF'.tr}: ${details.description}'),
                   backgroundColor: Colors.red,
                 ),
               );
