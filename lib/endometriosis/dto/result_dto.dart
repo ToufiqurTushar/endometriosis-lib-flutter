@@ -1,5 +1,4 @@
-import '../../common/method/utils.dart';
-import 'answer_dto.dart';
+import 'package:flutter_rapid/flutter_rapid.dart';
 
 class ResultDto {
   ResultDto({
@@ -90,19 +89,11 @@ class ResultDto {
   static fromJsonList(list) => List<ResultDto>.from(list.map((x) => ResultDto.fromJson(x)));
 
   getRiskScale() {
-    if(Utils.isLocaleEn()) {
-      return riskScaleEn??'';
-    } else {
-      return riskScaleBn??'';
-    }
+    return (riskScaleEn??'').tr;
   }
 
   getResult() {
-    if(Utils.isLocaleEn()) {
-      return resultEn??'';
-    } else {
-      return resultBn??'';
-    }
+    return (resultEn??'').tr;
   }
 }
 

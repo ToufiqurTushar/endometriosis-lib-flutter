@@ -473,7 +473,7 @@ class EndometriosisRepository extends HttpProvider {
                   Content(
                     isVisible: !isDetailsView,
                     type: ContentEnum.IMAGE,
-                    options: [Data(value: Utils.isLocaleEn()? "rating_severe_pain.png": "rating_severe_pain_bn.png")],
+                    options: [Data(value: Utils.isLocaleBn()? "rating_severe_pain_bn.png": "rating_severe_pain.png")],
                   ),
                   Content(
                     key: 'sm2',
