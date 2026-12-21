@@ -1,9 +1,8 @@
-import 'package:endometriosis_lib_flutter/endometriosis/npage/screening/endometriosis_screening_logic.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_rapid/flutter_rapid.dart';
 import '../../common/method/utils.dart';
 import '../dto/content.dart';
 import '../enum/yes_no_enum.dart';
+import '../npage/screening/endometriosis_screening_logic.dart';
 import 'animated_visibility.dart';
 import 'form/dropdown.dart';
 import 'form/radio_buttons.dart';
